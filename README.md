@@ -13,7 +13,7 @@
 
 ## À propos
 
-Étudiant en BTS SIO SLAM (major de promotion depuis 2024)
+Étudiant en BTS SIO SLAM
 
 ---
 
