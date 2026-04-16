@@ -1,7 +1,7 @@
 <h1 align="center">Benjamin Lorieul</h1>
 
 <p align="center">
-  Apprenti webmaster · BTS SIO SLAM · Ministère des Armées / DRHAT
+  Apprenti webmaster · BTS SIO SLAM
 </p>
 
 <p align="center">
