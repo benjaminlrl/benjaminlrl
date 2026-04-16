@@ -13,9 +13,7 @@
 
 ## À propos
 
-Étudiant en BTS SIO SLAM (major de promotion depuis 2024), j'effectue mon alternance au sein du **Ministère des Armées et des Anciens Combattants – DRHAT** à Tours, où je participe à la refonte du site institutionnel **RH Terre** aux normes DSFR.
-
-Mon objectif à terme : intégrer la licence ASSTRI en cybersécurité, puis un cycle ingénieur pour devenir expert en sécurité des systèmes d'information.
+Étudiant en BTS SIO SLAM (major de promotion depuis 2024)
 
 ---
 
@@ -33,7 +31,7 @@ Mon objectif à terme : intégrer la licence ASSTRI en cybersécurité, puis un 
 **Frameworks & CMS**
 
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter_4-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Joomla](https://img.shields.io/badge/Joomla-5091CD?style=flat-square&logo=joomla&logoColor=white)
 
 **Bases de données**
@@ -70,12 +68,6 @@ Mon objectif à terme : intégrer la licence ASSTRI en cybersécurité, puis un 
 - 📜 **Python** — OpenClassrooms *(fév. 2026)*
 - 📜 **Pix** — Certification nationale *(mai 2024)*
 - 📜 **Atelier RGPD** — CNIL *(en cours)*
-
----
-
-## Disponibilité
-
-🔍 **En recherche d'alternance à partir de septembre 2026** pour une licence en cybersécurité (ASSTRI – Cnam Sécurité Défense).
 
 ---
 
