@@ -57,7 +57,6 @@
 | [**Festival Organisateur**](https://github.com/benjaminlrl/Festival_Organisateur/releases) | Application desktop de gestion de tournois e-sport | C# · SQLite · Entity Framework |
 | [**Encyclopédie Astérix**](https://github.com/benjaminlrl/Encyclopedie-Asterix) | Encyclopédie interactive en application Windows Forms | C# · SQLite |
 | [**Portfolio**](https://github.com/benjaminlrl/portfolio) | Mon portfolio personnel | PHP · CodeIgniter 4 |
-| **RH Terre** *(pro)* | Refonte aux normes DSFR du site RH de l'Armée de Terre | PHP · JS · Joomla |
 
 ---
 
